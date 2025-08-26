@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prism-api"
+description = "prism-api is a tool that fetches data from a tag history based API."
+readme = "README.rst"
+requires-python = ">=3.9"
+dynamic = ["version"]
+authors = [
+  {name = "Jeremiah Lant", email = "jeremiahlant@gmail.com"}
+]
+maintainers = [
+  {name = "Jeremiah Lant", email = "jeremiahlant@gmail.com"}
+]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+]
+dependencies = [
+    "click"
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "flake8",
+    "black",
+    "isort",
+    "sphinx",
+]
+
+[project.scripts]
+prism-api = "prism_api.cli:cli"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.dynamic]
+version = {attr = "prism_api.__version__"}

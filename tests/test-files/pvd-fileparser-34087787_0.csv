@@ -1,0 +1,5 @@
+run_event_index,sequence,wafer_number,flow,process_module,process_type,recipe,alarm_or_normal,log_time,pressure_1,pressure_2,time,thickness,temperature,argon,react_1,react_2,cathode_power,cathode_1_voltage,cathode_1_current,cathode_2_voltage,cathode_2_current,anode_voltage,anode_current,substrate_forward_power,substrate_reflected_power,substrate_bias_voltage,percent_remaining_1,percent_remaining_2
+0,PM34_50Al_Mask,1,PM3_50Al_Mask,PM1,Etch,1A,N,2025-01-03 19:28:03,0.0,0.0,2.0,,0.4,0.0,0.0,0.0,0,50.0,7,0.0,,,,,,,,
+0,PM34_50Al_Mask,1,PM3_50Al_Mask,PM3,Sputter,50Al_FS_Mask,N,2025-01-03 19:16:17,0.0,0.0,2.1,0.0,22.0,0.0,0.0,0.0,2,-1.0,0,-2.0,0,45.0,0,1,0,0.0,80.4,
+1,PM34_50Al_Mask,1,PM3_50Al_Mask,PM1,Etch,1A,N,2025-01-03 21:18:19,0.0,0.0,2.0,,0.4,0.0,0.0,0.0,0,50.0,7,0.0,,,,,,,,
+1,PM34_50Al_Mask,1,PM3_50Al_Mask,PM3,Sputter,50Al_FS_Mask,N,2025-01-03 21:06:36,0.0005,0.0,6.1,102.0,22.0,15.1,0.0,0.0,4073,367.0,4,466.0,5,45.0,8,1,0,-1.0,80.4,

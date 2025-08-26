@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pvd-fileparser"
+description = "pvd-fileparser is a tool that analyzes and extracts data from Physical Vapor Deposition (PVD) machines."
+readme = "README.rst"
+requires-python = ">=3.9"
+dynamic = ["version"]
+authors = [
+  {name = "Jeremiah Lant", email = "jeremiahlant@gmail.com"}
+]
+maintainers = [
+  {name = "Jeremiah Lant", email = "jeremiahlant@gmail.com"}
+]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+]
+dependencies = [
+    "click"
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "flake8",
+    "black",
+    "isort",
+    "sphinx",
+]
+
+[project.scripts]
+pvd-fileparser = "pvd_fileparser.cli:cli"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.dynamic]
+version = {attr = "pvd_fileparser.__version__"}

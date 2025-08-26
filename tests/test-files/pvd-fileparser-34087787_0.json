@@ -1,0 +1,197 @@
+[
+  {
+    "header": {
+      "date": "2025-01-03T19:04:38",
+      "data_log_filename": "34087787_0.dlg",
+      "user": "sysadmin",
+      "load_lock": "CM1",
+      "pm1_etch": {
+        "wafer_count": 22568
+      },
+      "pm3_target": {
+        "initial_constant": 820.0,
+        "linear_constant": 1.8,
+        "parabolic_constant": 0.036,
+        "one_percent_usage": 200000.0,
+        "max_power": 10.0,
+        "power_ratio": 1.6,
+        "wafer_count": 72.0,
+        "material": "AlGW241001VR1000"
+      },
+      "pm4_target": {
+        "initial_constant": 780.0,
+        "linear_constant": 0.458,
+        "parabolic_constant": 0.036,
+        "one_percent_usage": 200000.0,
+        "max_power": 10.0,
+        "power_ratio": 1.2,
+        "wafer_count": 253.0,
+        "material": "Al-GW241001-025"
+      },
+      "comment": "IB 295 Batch 1"
+    },
+    "data": [
+      {
+        "sequence": "PM34_50Al_Mask",
+        "wafer_number": 1,
+        "flow": "PM3_50Al_Mask",
+        "process_module": "PM1",
+        "process_type": "Etch",
+        "recipe": "1A",
+        "alarm_or_normal": "N",
+        "log_time": "2025-01-03T19:28:03",
+        "pressure_1": 0.0,
+        "pressure_2": 0.0,
+        "time": 2.0,
+        "thickness": null,
+        "temperature": 0.4,
+        "argon": 0.0,
+        "react_1": 0.0,
+        "react_2": 0.0,
+        "cathode_power": 0,
+        "cathode_1_voltage": 50.0,
+        "cathode_1_current": 7,
+        "cathode_2_voltage": 0.0,
+        "cathode_2_current": null,
+        "anode_voltage": null,
+        "anode_current": null,
+        "substrate_forward_power": null,
+        "substrate_reflected_power": null,
+        "substrate_bias_voltage": null,
+        "percent_remaining_1": null,
+        "percent_remaining_2": null
+      },
+      {
+        "sequence": "PM34_50Al_Mask",
+        "wafer_number": 1,
+        "flow": "PM3_50Al_Mask",
+        "process_module": "PM3",
+        "process_type": "Sputter",
+        "recipe": "50Al_FS_Mask",
+        "alarm_or_normal": "N",
+        "log_time": "2025-01-03T19:16:17",
+        "pressure_1": 0.0,
+        "pressure_2": 0.0,
+        "time": 2.1,
+        "thickness": 0.0,
+        "temperature": 22.0,
+        "argon": 0.0,
+        "react_1": 0.0,
+        "react_2": 0.0,
+        "cathode_power": 2,
+        "cathode_1_voltage": -1.0,
+        "cathode_1_current": 0,
+        "cathode_2_voltage": -2.0,
+        "cathode_2_current": 0,
+        "anode_voltage": 45.0,
+        "anode_current": 0,
+        "substrate_forward_power": 1,
+        "substrate_reflected_power": 0,
+        "substrate_bias_voltage": 0.0,
+        "percent_remaining_1": 80.4,
+        "percent_remaining_2": null
+      }
+    ],
+    "alarms": [
+      ">Alarm , PM3 MODULE_DOWN Check Controller Communication & Cables., Fri Jan 03 19:08:30 2025"
+    ]
+  },
+  {
+    "header": {
+      "date": "2025-01-03T20:54:53",
+      "data_log_filename": "34087787_0.dlg",
+      "user": "sysadmin",
+      "load_lock": "CM1",
+      "pm1_etch": {
+        "wafer_count": 22569
+      },
+      "pm3_target": {
+        "initial_constant": 820.0,
+        "linear_constant": 1.8,
+        "parabolic_constant": 0.036,
+        "one_percent_usage": 200000.0,
+        "max_power": 10.0,
+        "power_ratio": 1.6,
+        "wafer_count": 72.0,
+        "material": "AlGW241001VR1000"
+      },
+      "pm4_target": {
+        "initial_constant": 780.0,
+        "linear_constant": 0.458,
+        "parabolic_constant": 0.036,
+        "one_percent_usage": 200000.0,
+        "max_power": 10.0,
+        "power_ratio": 1.2,
+        "wafer_count": 253.0,
+        "material": "Al-GW241001-025"
+      },
+      "comment": "IB 295 Batch 1"
+    },
+    "data": [
+      {
+        "sequence": "PM34_50Al_Mask",
+        "wafer_number": 1,
+        "flow": "PM3_50Al_Mask",
+        "process_module": "PM1",
+        "process_type": "Etch",
+        "recipe": "1A",
+        "alarm_or_normal": "N",
+        "log_time": "2025-01-03T21:18:19",
+        "pressure_1": 0.0,
+        "pressure_2": 0.0,
+        "time": 2.0,
+        "thickness": null,
+        "temperature": 0.4,
+        "argon": 0.0,
+        "react_1": 0.0,
+        "react_2": 0.0,
+        "cathode_power": 0,
+        "cathode_1_voltage": 50.0,
+        "cathode_1_current": 7,
+        "cathode_2_voltage": 0.0,
+        "cathode_2_current": null,
+        "anode_voltage": null,
+        "anode_current": null,
+        "substrate_forward_power": null,
+        "substrate_reflected_power": null,
+        "substrate_bias_voltage": null,
+        "percent_remaining_1": null,
+        "percent_remaining_2": null
+      },
+      {
+        "sequence": "PM34_50Al_Mask",
+        "wafer_number": 1,
+        "flow": "PM3_50Al_Mask",
+        "process_module": "PM3",
+        "process_type": "Sputter",
+        "recipe": "50Al_FS_Mask",
+        "alarm_or_normal": "N",
+        "log_time": "2025-01-03T21:06:36",
+        "pressure_1": 0.0005,
+        "pressure_2": 0.0,
+        "time": 6.1,
+        "thickness": 102.0,
+        "temperature": 22.0,
+        "argon": 15.1,
+        "react_1": 0.0,
+        "react_2": 0.0,
+        "cathode_power": 4073,
+        "cathode_1_voltage": 367.0,
+        "cathode_1_current": 4,
+        "cathode_2_voltage": 466.0,
+        "cathode_2_current": 5,
+        "anode_voltage": 45.0,
+        "anode_current": 8,
+        "substrate_forward_power": 1,
+        "substrate_reflected_power": 0,
+        "substrate_bias_voltage": -1.0,
+        "percent_remaining_1": 80.4,
+        "percent_remaining_2": null
+      }
+    ],
+    "alarms": [
+      ">Alarm , WPM3 MODULE_DOWN  Fri Jan 03 19:08:30 2025",
+      ">Alarm , PM3 MODULE_DOWN Check Controller Communication & Cables., Fri Jan 03 19:08:30 2025"
+    ]
+  }
+]
